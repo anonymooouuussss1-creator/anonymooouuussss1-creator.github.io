@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.anu.buddy",
-        "sha256_cert_fingerprints": ["53:0E:70:32:75:A7:FE:F4:DE:1C:AC:60:41:26:CF:18:73:64:F4:F0:A9:A3:E9:C9:BE:70:13:F5:29:69:6A:CA"]
+        "sha256_cert_fingerprints": ["5A:69:3A:08:12:2C:42:C9:4E:BD:1E:B0:39:EC:F3:92:6F:E9:D8:77:F7:CD:06:FD:27:C0:2F:56:95:CB:CB:D0"]
       }
     }]
